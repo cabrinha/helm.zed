@@ -1,11 +1,11 @@
 id = "helm"
 name = "Helm"
-version = "0.0.9"
+version = "0.0.10"
 schema_version = 1
 authors = [
-    "cabrinha <yuppie@hey.com>",
-    "MrJosh <hi@mrjosh.me>",
-    "Hemant Joshi <mail@hjoshi.me>",
+  "cabrinha <yuppie@hey.com>",
+  "MrJosh <hi@mrjosh.me>",
+  "Hemant Joshi <mail@hjoshi.me>",
 ]
 description = "Syntax highlighting for Helm templates"
 repository = "https://github.com/cabrinha/helm.zed"
