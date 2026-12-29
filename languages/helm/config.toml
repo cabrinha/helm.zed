@@ -21,9 +21,10 @@ tab_size = 2
 word_characters = ["-"]
 block_comment = ["{{/* ", " */}}"]
 autoclose_before = ";:.,=}])>"
+# Pair single braces, not `{{` or `{{-`. The injected YAML already closes the
+# first `{`, so a multi-character pair would add its closer on top of that `}`.
 brackets = [
-    { start = "{{", end = "}}", close = true, newline = false },
-    { start = "{{-", end = "-}}", close = true, newline = false },
+    { start = "{", end = "}", close = true, newline = false },
     { start = "(", end = ")", close = true, newline = false },
     { start = "\"", end = "\"", close = true, newline = false },
     { start = "`", end = "`", close = true, newline = false },
